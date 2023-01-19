@@ -32,5 +32,5 @@ Thankfully, it is easy to paste images. Though to resize we will need to add a c
 
 `We can also add code`
 
-Backslashes ('\') clear any Confusing Code
+Backslashes clear any Confusing Code
 
