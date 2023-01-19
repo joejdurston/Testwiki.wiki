@@ -27,5 +27,10 @@ Thankfully, it is easy to paste images. Though to resize we will need to add a c
 
 ## What about lists?
 - Lists are great
- - But ordered lists are a challenge
-  - You have to be good at adding spaces
+    - But lists with multiple levels are a challenge as you have to add a minimum of 4 spaces
+    - You have to be good at adding spaces
+
+`We can also add code`
+
+Backslashes ('\') clear any Confusing Code
+
