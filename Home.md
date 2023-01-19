@@ -8,19 +8,24 @@
 
 In this Wiki, we will explore a lot of market research into market research.
 
+## Some test markdown
+
 _This is italic_. __This is Bold__
 
 
 One challenge of using this for a company wiki is that it uses markdown.
 
-> Markdown is a lightweight markup language for creating formatted text using a plain-text editor.
+> Markdown is a lightweight mark-up language for creating formatted text using a plain-text editor.
 
 This is a section break:
 
 ***
 
-Thankfully, it is easy to paste images. Though to resize we will need to add a code bock
+Thankfully, it is easy to paste images. Though to resize we will need to add a code block
 
 <img src="https://user-images.githubusercontent.com/123005206/213435730-f06e5320-d8cb-4531-850e-800b14867641.png"  width="20%" height="20%">
 
-
+## What about lists?
+- Lists are great
+ - But ordered lists are a challenge
+  - You have to be good at adding spaces
