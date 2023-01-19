@@ -32,5 +32,10 @@ Thankfully, it is easy to paste images. Though to resize we will need to add a c
 
 `We can also add code`
 
-Backslashes clear any Confusing Code
+##Table of Contents:
+
+| Page | Description |
+| ----------- | ----------- |
+| Wiki Page 1| Link|
+| Wiki Page 2| Link|
 
