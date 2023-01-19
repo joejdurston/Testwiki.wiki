@@ -37,9 +37,9 @@ Thankfully, it is easy to paste images. Though to resize we will need to add a c
 | Page | Description |
 | ----------- | ----------- |
 | Wiki Page 1| [link](https://github.com/joejdurston/Testwiki/wiki/Page-1)|
-| Wiki Page 2| Link|
+| Wiki Page 2| [Link](https://github.com/joejdurston/Testwiki/wiki/Pros-and-Cons-of-GitHub-Wiki)|
 
-## USeful links for markdown:
+## Useful links for markdown:
 
 https://www.markdownguide.org/
 
